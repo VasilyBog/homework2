@@ -56,6 +56,5 @@ public class Main {
             double newTotalWorkers = totalWorkers+94;
             var newShiftHours = totalHours/newTotalWorkers;
             System.out.println("Если в компании работает "+newTotalWorkers+" человека, то всего "+newShiftHours+" часа работы может быть поделено между сотрудниками.");
-
     }
 }
